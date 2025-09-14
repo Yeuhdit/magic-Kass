@@ -1,0 +1,78 @@
+body {
+    background: linear-gradient(270deg, #6a0dad, #ff00ff, #ff1493, #00ffff);
+    background-size: 400%;
+    animation: gradientBG 5s ease infinite;
+    color: white;
+    font-family: 'Bangers', sans-serif;
+}
+
+main {
+    padding-top: 13%;
+}
+
+h1,
+h2,
+p {
+    font-weight: bold;
+    margin: 0.5%;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5%;
+    padding: 2%;
+    justify-content: space-between;
+    /* נותן אפקטים תלת-ממדיים */
+    transform-style: preserve-3d;
+    /* מרחק התצוגה כדי ליצור את האפקט התלת-ממדי */
+    perspective: 1200px;
+}
+
+.gallery-item {
+    width: calc(25% - 1.5%);
+    position: relative;
+    transition: transform 0.5s ease;
+}
+
+.gallery-item img {
+    height: 300px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 5%;
+    box-shadow: 0 0 30px rgba(255, 0, 255, 0.8);
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.gallery-item:hover {
+    transform: rotateY(15deg) scale(1.2);
+}
+
+.gallery-item:hover img {
+    transform: scale(1.2);
+    box-shadow: 0 0 50px rgba(255, 0, 255, 1);
+}
+
+/* צבעי  רקע מתחלפים */
+@keyframes gradientBG {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* רספונסיבי */
+/* Mobile */
+@media (max-width: 600px) {
+    .gallery-item {
+        width: calc(50% - 1.5%);
+    }
+
+}

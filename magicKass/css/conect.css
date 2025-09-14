@@ -1,0 +1,57 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #ff4081 40%, #8e24aa 60%);
+}
+
+/* כל הדיב=כל המלל */
+.thank-you-container {
+    color: white;
+    padding: 5%;
+    border-radius: 3%;
+    animation: fadeIn 1.5s ease-in-out;
+    box-shadow: 0 10px 30px rgba(245, 233, 4, 0.3);
+}
+
+.thank-you-title {
+    font-size: 40px;
+}
+
+.thank-you-text {
+    font-size: 20px;
+    margin: 1%;
+}
+
+/* חזרה  לדף בית */
+.home-link {
+    text-decoration: none;
+    color: white;
+    background: #ff4081;
+    margin-top: 4%;
+    padding: 2% 4%;
+    font-size: 16px;
+    display: inline-block;
+    border-radius: 4%;
+    transition: 0.3s;
+}
+
+.home-link:hover {
+    background: #f50057;
+    transform: scale(85%);
+
+}
+
+/* אנימציה פתיחהס */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="he">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>צור קשר - לונה פארק</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/form.css">
+    <link rel="icon" type="image/x-icon" href="../Favicon.jpg">
+</head>
+
+<body>
+
+    <header>
+        <a href="../index.html">
+            <img src="../files/images/logo (1).svg" alt="Magic Kass Logo" class="logo">
+        </a>
+
+        <nav class="root">
+            <ul class="nav-ul">
+                <li><a href="../index.html">דף הבית</a></li>
+                <li><a href="../pages/facilities.html">מתקנים</a></li>
+                <li><a href="../pages/gallery.html">גלריה</a></li>
+                <li><a href="../pages/testimonials.html">המלצות</a></li>
+                <li><a href="../pages/directions.html">הגעה</a></li>
+                <li><a href="../pages/about.html">אודות</a></li>
+                <li><a href="form.html">צור קשר</a></li>
+            </ul>
+            <div class="hamburger-container">
+                <div class="hamburger-icon">
+                    &#9776;
+                </div>
+                <ul class="menu-checkbox">
+                    <li><a href="../index.html">דף הבית</a></li>
+                    <li><a href="../pages/facilities.html">מתקנים</a></li>
+                    <li><a href="../pages/gallery.html">גלריה</a></li>
+                    <li><a href="../pages/testimonials.html">המלצות</a></li>
+                    <li><a href="../pages/directions.html">הגעה</a></li>
+                    <li><a href="../pages/about.html">אודות</a></li>
+                    <li><a href="form.html">צור קשר</a></li>
+                </ul>
+
+            </div>
+        </nav>
+    </header>
+
+    <div class="form-container">
+        <h1>צור קשר</h1>
+        <form action="conect.html" method="POST">
+            <div class="form-group">
+                <label for="full-name">שם מלא:</label>
+                <input type="text" name="full-name" required placeholder="הכנס את שמך המלא">
+            </div>
+
+            <div class="form-group">
+                <label for="email">דואר אלקטרוני:</label>
+                <input type="email" name="email" required placeholder="הכנס דואר אלקטרוני">
+            </div>
+
+            <div class="form-group">
+                <label for="phone">טלפון:</label>
+                <input type="tel" name="phone" required placeholder="הכנס מספר טלפון" pattern="[0-9]{9,10}"
+                    title="יש להזין מספר טלפון תקין בן 9-10 ספרות">
+            </div>
+
+            <div class="form-group">
+                <label for="message">הודעה:</label>
+                <textarea name="message" required placeholder="כתוב את ההודעה שלך"></textarea>
+            </div>
+
+            <div class="form-buttons">
+                <button type="submit" class="submit-btn">שלח</button>
+                <button type="reset" class="reset-btn">ביטול</button>
+            </div>
+        </form>
+
+    </div>
+
+
+    <footer>
+        <p>&copy; 2025 כל הזכויות שמורות ליהודית יברוב</p>
+        <a href="../pages/about.html"> הכירו אותנו 👉</a>
+
+    </footer>
+
+</body>
+
+</html>

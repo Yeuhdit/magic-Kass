@@ -1,0 +1,107 @@
+.main-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 80%;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding-top: 10%;
+  text-align: right;
+}
+
+h1 {
+  display: flex;
+  justify-content: center;
+  background-color: #690B7BBD;
+  color: white;
+  padding: 16px;
+  text-align: center;
+  border-radius: 10px;
+  font-family: sans-serif;
+}
+
+.waze-link {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  color: #983f8d;
+}
+
+.waze-link img {
+  width: 30px;
+  height: auto;
+  margin-right: 8px;
+  margin-left: 8px;
+}
+
+.waze-link:hover {
+  color: #00BFFF;
+}
+
+.intro {
+  font-size: 16px;
+  text-align: right;
+  line-height: 1.5;
+  width: 100%;
+
+}
+
+.line-break {
+  display: block;
+  height: 1em;
+}
+
+.important {
+  text-align: right;
+  font-size: 16px;
+  font-weight: bold;
+  font-style: italic;
+  width: 100%;
+}
+
+.bus-image-special {
+  float: right;
+  display: block;
+  width: 50%;
+}
+
+.route-table {
+  width: 50%;
+  border: 2px solid #690B7B;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.route-table th {
+  background-color: #FFFB00;
+  color: black;
+  padding: 10px;
+  text-align: center;
+}
+
+.route-table td {
+  text-align: center;
+  padding: 10px;
+  background-color: #f4f4f4;
+}
+
+/* עיצוב עבור העמודות: "מספר תחנה" ו-"פעילות התחנה" באותו גודל, ו"שם תחנה" פי 2 */
+.route-table th:nth-child(1),
+.route-table td:nth-child(1),
+.route-table th:nth-child(3),
+.route-table td:nth-child(3) {
+  width: 25%;
+}
+
+.route-table th:nth-child(2),
+.route-table td:nth-child(2) {
+  width: 50%;
+}

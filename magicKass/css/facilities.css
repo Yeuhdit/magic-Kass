@@ -1,0 +1,161 @@
+body {
+  background-image: url('../files/images/רקע-יפה-להורדה-חינם-28-768x768.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+  min-height: 100vh;
+  background-attachment: fixed; 
+}
+
+h1 {
+  font-size: 35px;
+  margin-top: 11%;
+  color:#fe4a6c;
+  animation: glitter 1.5s infinite alternate;
+}
+
+/* אנימציית טקסט זוהר */
+@keyframes glitter {
+  from {
+    text-shadow: 0 0 10px purple, 0 0 20px rgb(215, 10, 215);
+  }
+  to {
+    text-shadow: 0 0 20px pink, 0 0 30px rgb(104, 10, 104);
+  }
+}
+
+.confetti {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  animation: confetti-fall 5s linear infinite;
+}
+
+@keyframes confetti-fall {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(120vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.confetti:nth-child(1) { left: 10%; background: rgb(161, 18, 163); animation-duration: 4s; }
+.confetti:nth-child(2) { left: 20%; background: rgb(144, 8, 144); animation-duration: 6s; }
+.confetti:nth-child(3) { left: 30%; background: #6e206a; animation-duration: 5s; }
+.confetti:nth-child(4) { left: 40%; background: rgb(255, 0, 247); animation-duration: 4.5s; }
+.confetti:nth-child(5) { left: 50%; background: #f0f; animation-duration: 5.5s; }
+.confetti:nth-child(6) { left: 60%; background: #0ff; animation-duration: 6.5s; }
+.confetti:nth-child(7) { left: 70%; background: #ff0; animation-duration: 4s; }
+.confetti:nth-child(8) { left: 80%; background: #f0f; animation-duration: 5s; }
+.confetti:nth-child(9) { left: 90%; background: #0ff; animation-duration: 6s; }
+.confetti:nth-child(10) { left: 95%; background: #ff0; animation-duration: 4.2s; }
+
+section.ferris {
+  margin: 50px auto;
+  padding: 20px;
+}
+
+section.ferris h2 {
+  margin-bottom: 20px;
+  color: purple;
+}
+
+.ferris-wheel {
+  position: relative;
+  width: 400px;
+  height: 400px;
+  margin: 0 auto;
+  border: 5px solid rgba(243, 238, 240, 0);
+  border-radius: 50%;
+  overflow: hidden;
+  animation: spin 20s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.ferris-wheel img {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #fff;
+  box-shadow: 0 0 10px rgba(233, 11, 103, 0.7);
+}
+
+/* מיקום התמונות על המעגל */
+.ferris-wheel img:nth-child(1) { top: 10px; left: 50%; transform: translateX(-50%); }
+.ferris-wheel img:nth-child(2) { top: 50%; right: 10px; transform: translateY(-50%); }
+.ferris-wheel img:nth-child(3) { bottom: 10px; left: 50%; transform: translateX(-50%); }
+.ferris-wheel img:nth-child(4) { top: 50%; left: 10px; transform: translateY(-50%); }
+
+section.carousel {
+  margin: 50px 0;
+}
+
+section.carousel h2 {
+  margin-bottom: 20px;
+  color: #f40a6c;
+}
+
+.carousel-container {
+  width: 100%;
+  overflow: hidden;
+  margin: auto;
+}
+
+.carousel {
+  display: flex;
+  animation: slide 15s linear infinite;
+}
+
+.carousel img {
+  width: 200px;
+  margin: 0 10px;
+  border: 3px solid #ff7eb3;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.carousel img:hover {
+  transform: scale(1.1);
+}
+
+@keyframes slide {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+
+/*   - רספונסיביות */
+@media (max-width: 768px) {
+  .ferris-wheel {
+    width: 300px;
+    height: 300px;
+  }
+  .ferris-wheel img {
+    width: 80px;
+    height: 80px;
+  }
+  h1 {
+    font-size: 28px;
+    margin-top: 15%;
+  }
+  .carousel img {
+    width: 150px;
+  }
+}

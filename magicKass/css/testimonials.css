@@ -1,0 +1,92 @@
+/* הבואה ללא החץ */
+.slide {
+    background-color: #6A4C9C;
+    color: white;
+    padding: 2%;
+    border-radius: 5%;
+    max-width: 80%;
+    margin: 2% auto;
+    position: relative;
+    animation: fadeIn 0.7s ease-out;
+    box-shadow: 0 6px 10px rgba(232, 15, 185, 0.3);
+    /* צל להדגשה */
+    transition: all 0.3s ease-in-out;
+
+}
+
+.like-button {
+    margin-bottom: 15px;
+    background-color: rgb(220, 20, 173);
+    font-size: 14px;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+
+}
+
+.like-button:hover {
+    transform: scale(1.05);
+    /* הגדלה קלה */
+    background-color: rgb(152, 247, 10);
+
+}
+
+.hero {
+    padding-top: 10%;
+    font-weight: 900;
+    color: rgb(220, 20, 173);
+    font-size: 30px;
+    text-align: center;
+
+
+}
+
+/* חץ */
+.slide::after {
+    content: "";
+    position: absolute;
+    bottom: -6%;
+    /* מזיז את החץ ללמטה */
+    left: 50%;
+    transform: translateX(-50%);
+    /* מרכז בטוח!! את החץ */
+    border-left: 3vw solid transparent;
+    border-right: 3vw solid transparent;
+    border-top: 2vw solid #6A4C9C;
+    transition: all 0.3s ease-in-out;
+}
+
+.slide:hover {
+    transform: scale(1.05);
+    /* הגדלה קלה */
+    transition: all 0.3s ease-in-out;
+    /* מעבר חלק */
+}
+
+.slide:hover::after {
+    transform: scale(1.1);
+    transition: all 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* רספונסיביות */
+@media (max-width: 600px) {
+    .slide {
+        width: 90%;
+    }
+
+    .hero h1 {
+        font-size: 24px;
+    }
+}
